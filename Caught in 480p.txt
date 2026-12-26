@@ -1,5 +1,5 @@
 REM types in google when in home screen to catch someone in the "act"
-STRING https://twitter.com/IrinaKumai/status/1591430766101434369
+STRING Pornhub.com
 STRING_DELAY 900
 DELAY 250
 ENTER
